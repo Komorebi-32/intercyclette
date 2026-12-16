@@ -1,1 +1,6 @@
 *.odt
+# Python cache
+__pycache__/
+*.pyc
+# LibreOffice lock files
+.~lock.*
